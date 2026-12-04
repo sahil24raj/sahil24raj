@@ -8,8 +8,8 @@
 <h2>AI ML student or full-stack developer</h2>
 <p>SR24+</p>
 <p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in  Nawabganj Unnao UP · Building at chandigarh university UP campus</sub></p>
-<p><a href="https://github.com/sahil24raj">GitHub</a></p>
+<p><sub>Building at Chandigarh University UP Campus</sub></p>
+<p><a href="https://www.linkedin.com/in/sahil24raj/">Linkedin</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/219610291?u=3ff8c0c9b36fc6a863de3902968675439276d6bd&amp;v=4" width="180" alt="Sahil Raj GitHub avatar" />
