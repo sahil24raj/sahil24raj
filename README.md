@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · sahil24raj</sub></p>
 <h1>Sahil Raj</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>AI ML student or full-stack developer</h2>
 <p>SR24+</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in  Nawabganj Unnao UP · Building at chandigarh university UP campus</sub></p>
