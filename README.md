@@ -113,7 +113,7 @@
 <table width="100%">
 <tr>
 <td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://sr24plus.base44.app/">My Portfolio Site</a></td>
+<td width="38%" valign="middle" align="right"><a href="https://sr24plus.base44.app/">SR24plus</a></td>
 </tr>
 </table>
 
