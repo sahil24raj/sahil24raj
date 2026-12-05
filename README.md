@@ -20,7 +20,7 @@
 I am an <strong>AI/ML student and Full-Stack MERN Developer</strong> at <strong>Chandigarh University UP Campus</strong>, building under the <strong>SR24+</strong> identity. I focus on turning real-world ideas into scalable web applications, applied AI/GenAI tools, and strong problem-solving foundations.
 </p>
 <ul>
-  <li>🔭 <strong>Currently Building:</strong> <a href="https://mastiverse.pages.dev/"><strong>MastiVerse</strong></a> (<a href="https://github.com/sahil24raj/Masti24Verse">Masti24Verse</a>) — interactive web entertainment &amp; community platform</li>
+  <li>🔭 <strong>Currently Building:</strong> <a href="https://mastiverse.pages.dev/"><strong>MastiVerse</strong></a> — interactive web entertainment &amp; community platform</li>
   <li>💻 <strong>Core Skills:</strong> Python, Full-Stack MERN (MongoDB, Express.js, React, Node.js), DSA in C++, Basic AI/ML &amp; GenAI, SQL &amp; CS Fundamentals</li>
   <li>📍 <strong>Location:</strong> Unnao / Lucknow, Uttar Pradesh, India</li>
   <li>🎯 <strong>Open To:</strong> Full-Stack MERN &amp; AI/ML Internships, Software Engineering Roles, and Collaborative Builds</li>
